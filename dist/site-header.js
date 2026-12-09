@@ -13,7 +13,7 @@
 
   mount.innerHTML = `
     <header class="site-header container mx-auto">
-      <a class="site-brand" href="${home}">home</a>
+      <a class="site-brand" href="${home}">judith yeo</a>
       <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
         <span class="site-sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
       </button>
