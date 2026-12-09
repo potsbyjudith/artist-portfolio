@@ -7,7 +7,7 @@
   const home = onHomePage ? "index.html" : "../index.html";
   const projectItems = [
     ["wall tiles", "portfolio.html?project=walltile"],
-    // ["slip cast tumblers", "portfolio.html?project=tumblers"],
+    ["stacking tumblers", "portfolio.html?project=tumblers"],
     ["past work", "past_work.html"]
   ];
 
