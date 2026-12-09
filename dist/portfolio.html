@@ -5,15 +5,13 @@
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>potsbyjudith - portfolio</title>
+  <title>Daniel Moder - Portfolio</title>
   <meta name="description"
-    content="potsbyjudith portfolio ">
+    content="Daniel Moder - Portfolio ">
   <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
   <link rel="stylesheet" href="output.css" />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Alpine.js -->
-  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
   <!-- Start - Fonts -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,260 +42,16 @@
 <body
   class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500 font-avenir">
   <!-- Navbar -->
-  <header class="flex w-full overflow-hidden pt-10 pb-1">
-    <nav id="nav" x-data="{ open: false }" role="navigation" class="w-full">
-      <div class="container mx-auto flex flex-wrap items-center md:flex-no-wrap">
-        <div class="mr-4 md:mr-8">
-          <a href="../index.html" class="text-2xl">potsbyjudith</a>
-        </div>
-        <div class="ml-auto md:hidden flex items-center justify-start">
-          <button onclick="menuToggle()" @click="open = !open"
-            class="tap-highlight-transparent text-black dark:text-white w-5 h-5 relative focus:outline-none"
-            @click="open = !open">
-            <span class="sr-only">Open main menu</span>
-            <div class="block w-5 absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
-              <span aria-hidden="true"
-                class="block absolute h-0.5 w-5 bg-current transform transition duration-500 ease-in-out"
-                :class="{'rotate-45': open,' -translate-y-1.5': !open }"></span>
-              <span aria-hidden="true"
-                class="block absolute  h-0.5 w-5 bg-current   transform transition duration-500 ease-in-out"
-                :class="{'opacity-0': open } "></span>
-              <span aria-hidden="true"
-                class="block absolute  h-0.5 w-5 bg-current transform  transition duration-500 ease-in-out"
-                :class="{'-rotate-45': open, ' translate-y-1.5': !open}"></span>
-            </div>
-          </button>
-        </div>
-        <div id="menu"
-          class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center">
-          <ul id="ulMenu"
-            class="flex flex-col duration-300 ease-out md:space-x-5 sm:transition-none mt-5 md:flex-row md:items-center md:ml-auto md:mt-0 md:pt-0 md:border-0">
-            <li class="group transition duration-300">
-              <a href="portfolio.html" class="text-2xl">portfolio
-                <span class="hidden md:block h-0.5 bg-black dark:bg-white"></span>
-              </a>
-            </li>
-            <li class="group transition duration-300">
-              <a href="about_me.html" class="text-2xl">about
-                <span
-                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white">
-                </span>
-              </a>
-            </li>
-            <li class="group transition duration-300">
-              <a href="contact.html" class="text-2xl">contact
-                <span
-                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white">
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-  </header>
+  <div id="site-header"></div>
   <!-- Content -->
   <div class="container mx-auto">
     <section class="pt-10">
       <div class="container w-full">
-        <h1 class="text-4xl font-light pb-5"><b>portfolio</b></h1>
-        <div class="flex flex-wrap w-full">
-          <div class="flex w-full md:w-1/2 flex-wrap">
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aXzQ5gIvOtkhCIGN_IMG_2492.HEIC?auto=format,compress" data-fancybox="gallery">
-                  <img alt="peony plate"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aXzQ5gIvOtkhCIGN_IMG_2492.HEIC?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/Z_X_FHdAxsiBwdt6_4D4D24E7-BEC3-414E-9CFF-78364F5D5C4C_1_201_a.heic?auto=format,compress" data-fancybox="gallery">
-                  <img alt="flower spiny mug"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/Z_X_FHdAxsiBwdt6_4D4D24E7-BEC3-414E-9CFF-78364F5D5C4C_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/Z_S4sHdAxsiBwbQV_8DC90BF2-06E6-49F7-998F-8D5A77641CEF.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="embellished mug"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/Z_S4sHdAxsiBwbQV_8DC90BF2-06E6-49F7-998F-8D5A77641CEF.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aXzQ4gIvOtkhCIGJ_IMG_2501.HEIC?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="single persmimmon plate"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aXzQ4gIvOtkhCIGJ_IMG_2501.HEIC?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAsxIfIqRLdaBmVJ_88B8AE3B-776A-4C16-9836-DD1DCCC2D149_1_201_a.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="b&w taped mug"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAsxIfIqRLdaBmVJ_88B8AE3B-776A-4C16-9836-DD1DCCC2D149_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="flex w-full md:w-1/2 flex-wrap">
-            <div class="w-full p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAsuJvIqRLdaBmRY_1B83ABE8-BBB7-4084-87BA-8997103C8F66_1_201_a.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="orb"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAsuJvIqRLdaBmRY_1B83ABE8-BBB7-4084-87BA-8997103C8F66_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAnyWvIqRLdaBj5P_DSCF6955.jpeg?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="small CSBFB"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAnyWvIqRLdaBj5P_DSCF6955.jpeg?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/Z_3TIuvxEdbNPCqw_A162E160-DC03-4DBD-BB53-C903130B25C4_1_201_a.jpeg?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="side view"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/Z_3TIuvxEdbNPCqw_A162E160-DC03-4DBD-BB53-C903130B25C4_1_201_a.jpeg?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aBBK_vIqRLdaBsSX_362D3058-94B7-40AB-AE54-470323AE7C45_1_201_a.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="flower bowl"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aBBK_vIqRLdaBsSX_362D3058-94B7-40AB-AE54-470323AE7C45_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aXzQ4wIvOtkhCIGK_IMG_2503.HEIC?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="double persmimmon plate"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aXzQ4wIvOtkhCIGK_IMG_2503.HEIC?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="flex w-full md:w-1/2 flex-wrap">
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAst0vIqRLdaBmRI_297B3A0A-78D0-476E-B61A-709380CBAB66_1_201_a.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="wavy tumbler 1"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAst0vIqRLdaBmRI_297B3A0A-78D0-476E-B61A-709380CBAB66_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAst0_IqRLdaBmRJ_DC757E35-D65D-4A3A-9A91-4E7368A6CDEC_1_201_a.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="wavy tumbler 2"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAst0_IqRLdaBmRJ_DC757E35-D65D-4A3A-9A91-4E7368A6CDEC_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAnyZPIqRLdaBj5U_DSCF6971.jpeg?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="floral altered mug"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAnyZPIqRLdaBj5U_DSCF6971.jpeg?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aANI1evxEdbNPPqN_081CFA01-AB4D-4194-9D16-157A703C20A5_1_105_c.jpeg?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="other side view of taped mug"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aANI1evxEdbNPPqN_081CFA01-AB4D-4194-9D16-157A703C20A5_1_105_c.jpeg?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAsrZvIqRLdaBmOk_195A5A3F-AE4B-475E-BD1B-77A01690D973_1_105_c.jpeg?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="pair of taped tumblers"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAsrZvIqRLdaBmOk_195A5A3F-AE4B-475E-BD1B-77A01690D973_1_105_c.jpeg?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/Z_3RtuvxEdbNPCql_47B3990E-6F11-4B8D-B6BF-E8BD4BF1D425_1_201_a.jpeg?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="PB teacups"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/Z_3RtuvxEdbNPCql_47B3990E-6F11-4B8D-B6BF-E8BD4BF1D425_1_201_a.jpeg?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="flex w-full md:w-1/2 flex-wrap">
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAst1PIqRLdaBmRK_4F53E04B-6264-45A7-8482-D7D61273438D_1_201_a.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="wavy tumbler 3"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAst1PIqRLdaBmRK_4F53E04B-6264-45A7-8482-D7D61273438D_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full md:w-1/2 p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/aAst1fIqRLdaBmRL_0D81B5B4-AD28-40D7-9522-F3EB850E2B96_1_201_a.heic?auto=format,compress"
-                  data-fancybox="gallery">
-                  <img alt="wavy 4"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/aAst1fIqRLdaBmRL_0D81B5B4-AD28-40D7-9522-F3EB850E2B96_1_201_a.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-            <div class="w-full p-1">
-              <div class="overflow-hidden h-full w-full">
-                <a href="https://images.prismic.io/potsbyjudith/Z_S8AndAxsiBwbQ8_2661E02D-4884-4EA7-BF4F-A13F7E395C19.heic?auto=format,compress" data-fancybox="gallery">
-                  <img alt="embellished flower mug"
-                    class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
-                    src="https://images.prismic.io/potsbyjudith/Z_S8AndAxsiBwbQ8_2661E02D-4884-4EA7-BF4F-A13F7E395C19.heic?auto=format,compress" />
-                </a>
-              </div>
-            </div>
-          </div>
+        <h1 class="text-4xl font-light pb-5"><b>Portfolio</b></h1>
+        <div id="project-description" class="mb-8 max-w-3xl" hidden>
+          <p id="project-description-copy" class="text-lg leading-relaxed"></p>
         </div>
+        <div id="portfolio-gallery" class="grid grid-cols-1 md:grid-cols-2 gap-2 w-full md:w-4/5"></div>
       </div>
     </section>
   </div>
@@ -329,12 +83,8 @@
     </div>
   </footer>
   <script src="fade_in.js"></script>
-  <script src="menu.js"></script>
-
-  <!-- Script for the LightBox -->
-  <script>
-    Fancybox.bind("[data-fancybox]", {});
-  </script>
+  <script src="portfolio.js"></script>
+  <script src="site-header.js"></script>
 </body>
 
 </html>
