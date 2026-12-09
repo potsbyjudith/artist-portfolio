@@ -7,8 +7,8 @@
   const home = onHomePage ? "index.html" : "../index.html";
   const projectItems = [
     ["wall tiles", "portfolio.html?project=walltile"],
-    ["thrown work", "portfolio.html?project=thrownwork"],
-    ["slip cast tumblers", "portfolio.html?project=tumblers"],
+    // ["slip cast tumblers", "portfolio.html?project=tumblers"],
+    ["past work", "past_work.html"]
   ];
 
   mount.innerHTML = `
