@@ -46,7 +46,7 @@
       .site-projects-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; }
       .site-projects:hover .site-projects-menu, .site-projects:focus-within .site-projects-menu, .site-projects.is-open .site-projects-menu { display: block; }
       .site-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
-      @media (prefers-color-scheme: dark) { .site-projects-menu { background: black; color: white; } }
+      // @media (prefers-color-scheme: dark) { .site-projects-menu { background: black; color: white; } }
       @media (max-width: 767px) {
         .site-header { flex-wrap: wrap; }
         .site-menu-toggle { display: block; }
