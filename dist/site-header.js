@@ -12,7 +12,7 @@
   ];
 
   mount.innerHTML = `
-    <header class="site-header">
+    <header class="site-header container mx-auto">
       <a class="site-brand" href="${home}">home</a>
       <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
         <span class="site-sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
@@ -34,9 +34,9 @@
     </header>
     <style>
       .site-header { position: relative; z-index: ; display: flex; align-items: center; justify-content: space-between; padding: 2.5rem 0 .25rem; }
-      .site-header a { color: inherit; text-decoration: none; font-size: 1.5rem; }
+      .site-header a { color: inherit; text-decoration: none; font-size: 1.25rem; }
       .site-header a:hover, .site-header a:focus-visible { text-decoration: underline; }
-      .site-brand, .site-header button { color: inherit; font: inherit; font-size: 1.5rem; }
+      .site-brand, .site-header button { color: inherit; font: inherit; font-size: 1.25rem; }
       .site-menu-toggle, .site-projects-toggle { border: 0; background: transparent; cursor: pointer; padding: .25rem 0; }
       .site-menu-toggle { display: none; }
       .site-nav-list, .site-projects-menu { list-style: none; margin: 0; padding: 0; }
