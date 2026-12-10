@@ -25,9 +25,19 @@ const slipCastImages = [
   { alt: "tumbler", projects: ["tumblers"], src: "https://images.prismic.io/potsbyjudith/x_BMve1uIviXC3X4_IMG_5440.jpeg?auto=format,compress" },
 ];
 
-const projects = ["walltile", "tumblers"];
+const carvedPlateImages = [
+  { alt: "plate", projects: ["carvedplates"], src: "https://images.prismic.io/potsbyjudith/aXzQ5gIvOtkhCIGN_IMG_2492.HEIC?auto=format,compress" },
+  { alt: "plate", projects: ["carvedplates"], src: "https://images.prismic.io/potsbyjudith/aXzQ4gIvOtkhCIGJ_IMG_2501.HEIC?auto=format,compress" },
+  { alt: "plate", projects: ["carvedplates"], src: "https://images.prismic.io/potsbyjudith/aXzQ5QIvOtkhCIGM_IMG_2490.HEIC?auto=format,compress" },
 
-const portfolioImages = [...wallTileImages, ...slipCastImages];
+  { alt: "plate", projects: ["carvedplates"], src: "https://images.prismic.io/potsbyjudith/aXzQ4wIvOtkhCIGK_IMG_2503.HEIC?auto=format,compress" },
+  { alt: "plate", projects: ["carvedplates"], src: "https://images.prismic.io/potsbyjudith/aXzQ5AIvOtkhCIGL_IMG_2508.HEIC?auto=format,compress" },
+  { alt: "plate", projects: ["carvedplates"], src: "https://images.prismic.io/potsbyjudith/aXzQ4gIvOtkhCIGH_IMG_2495.HEIC?auto=format,compress" },
+];
+
+const projects = ["walltile", "tumblers", "carvedplates"];
+
+const portfolioImages = [...wallTileImages, ...slipCastImages, ...carvedPlateImages];
 
 const projectDetails = {
   walltile: {
@@ -43,6 +53,13 @@ const projectDetails = {
     description: `
       This was my first foray into slip casting. I designed these stacking tumblers 
       as I was wanting a simple and consistent canvas for my vinyl and tape decoration.
+    `
+  },
+  carvedplates: {
+    name: "carved plates",
+    description: `
+      During my residency at Chehalem Cultural Center, I was focused making plates
+      with slip inlaid carved peonies, persimmons, and chrysanthemums.
     `
   },
 };
@@ -72,7 +89,7 @@ gallery1.innerHTML = [...visibleImages.slice(0, midwayIndex)].map((image) => {
   return `
     <div class="p-1">
       <div class="overflow-hidden h-full w-full">
-        <a href="${image.src}" data-fancybox="${galleryGroup}">
+        <a href="${image.src}">
           <img data-projects="${tags}" alt="${image.alt}"
             class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
             src="${image.src}" />
@@ -87,7 +104,7 @@ gallery2.innerHTML = [...visibleImages.slice(midwayIndex)].map((image) => {
   return `
     <div class="p-1">
       <div class="overflow-hidden h-full w-full">
-        <a href="${image.src}" data-fancybox="${galleryGroup}">
+        <a href="${image.src}">
           <img data-projects="${tags}" alt="${image.alt}"
             class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
             src="${image.src}" />

@@ -8,6 +8,7 @@
   const projectItems = [
     ["wall tiles", "portfolio.html?project=walltile"],
     ["stacking tumblers", "portfolio.html?project=tumblers"],
+    ["carved plates", "portfolio.html?project=carvedplates"],
     ["past work", "past_work.html"]
   ];
 
