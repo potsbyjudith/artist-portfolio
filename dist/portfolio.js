@@ -61,7 +61,7 @@ const projectDetails = {
   carvedplates: {
     name: "carved plates",
     description: `
-      During my residency at Chehalem Cultural Center, I was focused making plates
+      During my residency at Chehalem Cultural Center, I was focused on making plates
       with slip inlaid carved peonies, persimmons, and chrysanthemums.
     `
   },
