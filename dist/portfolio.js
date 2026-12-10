@@ -2,20 +2,20 @@
 // Set `wide: true` to let an image span both columns on larger screens.
 const wallTileImages = [
   { alt: "grid 4 by 3", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/fhSD6jeMsLcMjYjm_IMG_6843.jpeg?auto=format,compress" },
+  { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/SqXE6SHUzO8Jr6f3_walltile_072.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/E7Ffz-mUs8xAdLSN_walltile_045.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/nt6QAwSn6iyI7VGS_walltile_032.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/uiDb0OoXBZWKXPKQ_walltile_027.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/EOml7yBfbIqzdfVC_walltile_015.jpeg?auto=format,compress" },
-  { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/SqXE6SHUzO8Jr6f3_walltile_072.jpeg?auto=format,compress" },
-  { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/HKtQ3O6rCoUjXBPd_walltile_064.jpeg?auto=format,compress" },
+  { alt: "wall tile", projects: ["walltile"], isInColumnOne: true, src: "https://images.prismic.io/potsbyjudith/YOCNbTbzWlbSPu7D_walltile_081.jpeg?auto=format,compress" },
 
   { alt: "grid 4 by 3 right side view", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/Gwvp2gTTFKLt0kEH_63590398-541e-41f2-a54b-11fa90c90470.jpeg?auto=format,compress" },
   { alt: "grid 4 by 3 left side view", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/wq6_GljtpR2r6t68_IMG_6846.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/HKtQ3O6rCoUjXBPd_walltile_064.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/4qiSEtHQ6jykdlv3_walltile_051.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/-5oapc-WHpxx4m1W_walltile_039.jpeg?auto=format,compress" },
-  { alt: "wall tile", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/YOCNbTbzWlbSPu7D_walltile_081.jpeg?auto=format,compress" },
   { alt: "wall tile", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/UdvCDOIjvDLzTrFz_walltile_048.jpeg?auto=format,compress" },
+  { alt: "wall tile", projects: ["walltile"], isInColumnOne: false, src: "https://images.prismic.io/potsbyjudith/tYLLgzNWv7stJqLV_walltile_042.jpeg?auto=format,compress" },
 ];
 
 const slipCastImages = [
